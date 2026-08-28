@@ -1,0 +1,13 @@
+# Core Web Framework
+Flask>=3.0.0
+flask-cors>=4.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Generative AI Provider SDKs
+google-generativeai>=0.8.0
+openai>=1.12.0
+
+# Testing & Utilities
+pytest>=7.4.0
+pytest-mock>=3.12.0
